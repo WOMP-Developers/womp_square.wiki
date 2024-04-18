@@ -5,5 +5,5 @@
 Authentication/Authorization
 - [SRP](https://github.com/WOMP-Developers/womp_square/wiki/Feature:-SRP)
 - [Freight](https://github.com/WOMP-Developers/womp_square/wiki/Feature:-Freight)
-- Services: Discord (TODO)
-- Services: Mumble (TODO)
+- [Mumble Service](https://github.com/WOMP-Developers/womp_square/wiki/Feature:-Mumble-Service)
+- [Discord Service](https://github.com/WOMP-Developers/womp_square/wiki/Feature:-Discord-Service)
