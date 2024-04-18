@@ -10,3 +10,12 @@ One of the core functions of any alliance is the ability to manage a "Ship Repla
 - As a user with the appropriate permissions I can see a history of all "SRP Requests"
 - As a user I can attach a verified zkillboard link with my "SRP Request"
 - As a user I can attach a description with my "SRP Request"
+
+#### Additional Ideas
+
+##### Upload BR's to allow automatic verification
+
+**Idea**:
+> Maybe an option for SRP - we could have FCs attach a battle report and use that to validate the SRP claim (or potentially automate the claim completely).
+
+-- Paden Drasil
